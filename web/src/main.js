@@ -8,7 +8,7 @@ const icon = name => `<i data-lucide="${name}" aria-hidden="true"></i>`;
 const number = value => Number(value).toLocaleString('en-US');
 let db, view = 'overview', method = 'all', family = 'all', page = 0, search = '', frame = 0, playing = false, timer;
 const pageSize = 12;
-const repo = 'https://github.com/jabrielabdillle/realtime-recommendation-pipeline';
+const repo = 'https://github.com/jabrielabdillle/Reinforcement-Learning-Navigation-System';
 
 function filters() {
   const clauses = [], values = [];
@@ -21,7 +21,7 @@ function filters() {
 function shell() {
   document.querySelector('#app').innerHTML = `
     <aside class="sidebar">
-      <a class="brand" href="#overview" aria-label="Adaptive Robotics overview"><span class="brand-mark">${icon('box')}</span><span>Adaptive<span class="brand-small">Robotics lab</span></span></a>
+      <a class="brand" href="#overview" aria-label="Reinforcement Learning Navigation System overview"><span class="brand-mark">${icon('box')}</span><span>Reinforcement Learning<span class="brand-small">Navigation System</span></span></a>
       <div class="workspace"><span class="workspace-icon">R</span><div>Navigation research<small>Local experiment workspace</small></div><span class="version">v0.1</span></div>
       <p class="nav-label">Workspace</p>
       <nav aria-label="Main navigation">
@@ -31,7 +31,7 @@ function shell() {
     </aside>
     <div class="main-shell"><header class="topbar"><span>Workspace <span class="slash">/</span> ${view==='overview'?'Training overview':view==='episodes'?'Episode explorer':'Research notes'}</span><span class="status"><span></span> Browser SQLite</span></header>
       <main id="main" tabindex="-1"></main>
-      <footer>Adaptive Robotics Training Platform <span>Simulated navigation · No physical robot control</span></footer>
+      <footer>Reinforcement Learning Navigation System <span>Simulated navigation · No physical robot control</span></footer>
     </div>
     <dialog id="detail"><button class="icon-button close" aria-label="Close episode details">${icon('x')}</button><div id="detail-content"></div></dialog>`;
   document.querySelectorAll('[data-view]').forEach(button => button.addEventListener('click', () => navigate(button.dataset.view)));

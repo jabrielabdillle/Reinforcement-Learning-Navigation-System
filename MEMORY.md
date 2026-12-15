@@ -6,8 +6,8 @@ Updated: 2026-11-15
 
 - User first requested autonomous-agent project context and a GitHub repository for a Kafka/Flink/Feast recommendation pipeline.
 - User then selected robotics simulation curriculum and explicitly requested reinforcement learning plus updates to all context files.
-- Current project: Adaptive Robotics Training Platform.
-- Repository: https://github.com/jabrielabdillle/realtime-recommendation-pipeline (public visibility authorized; slug retained).
+- Current project: Reinforcement Learning Navigation System.
+- Repository: https://github.com/jabrielabdillle/Reinforcement-Learning-Navigation-System (public).
 - Required RL: PPO robot navigation policy. Initial curriculum selector: performance-based rules, with random and fixed baselines. Learned teacher is optional.
 
 ## Current state
@@ -21,7 +21,7 @@ Updated: 2026-11-15
 - W1 dashboard implemented and tested: 18,000 mock SQLite episodes, measured PPO replay, seven passing production-build Playwright checks.
 - M0a merged via PR #1.
 - Repository is public. W1 merged via PR #2; GitHub Actions Pages deployment succeeded (run 43773800553).
-- Live URL: https://jabrielabdillle.github.io/realtime-recommendation-pipeline/
+- Live URL: https://jabrielabdillle.github.io/Reinforcement-Learning-Navigation-System/
 - Live browser verification: 18,000 records loaded; Adaptive filter returns 6,000 across five runs.
 - Next: resolve M0b runtime prerequisites and implement the streaming reliability proof.
 - Taste design gate remains FAIL 47; report records findings and dashboard applicability. Functional CI passed.
@@ -52,3 +52,5 @@ Read AGENTS.md and execute M0 in docs/BACKLOG.md. Check Docker, Python, Java, bu
 ## Maintenance
 
 Replace stale current-state entries; append concise outcomes. Design rationale belongs in DECISIONS.md. Keep secrets and large logs out of memory.
+
+2026-12-14: User renamed Waypoint-Lab to Reinforcement Learning Navigation System. Updated repository links and dashboard title; no model or scope changes.
