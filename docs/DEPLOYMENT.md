@@ -30,7 +30,7 @@ Playwright uses installed Google Chrome on macOS by default and its bundled Chro
 
 Set Settings > Pages > Source to GitHub Actions. The web workflow tests the production bundle on pull requests, then uploads and deploys it after merge to main. Relative asset URLs support the repository subpath. No custom domain is needed.
 
-Expected URL: https://jabrielabdillle.github.io/realtime-recommendation-pipeline/
+Expected URL: https://jabrielabdillle.github.io/Reinforcement-Learning-Navigation-System/
 
 Always verify the deployment job and the live URL before claiming publication. GitHub Pages and Actions usage limits still apply; do not enable paid upgrades or billing to bypass them.
 

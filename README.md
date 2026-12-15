@@ -1,4 +1,4 @@
-# Adaptive Robotics Training Platform
+# Reinforcement Learning Navigation System
 
 A real-time curriculum recommendation system for a reinforcement-learning robot in simulated warehouse navigation. Episode results flow through Kafka and Flink into Feast; a low-latency service recommends the robot's next practice scenario.
 
@@ -37,7 +37,7 @@ Python, Gymnasium, PyTorch, Stable-Baselines3 PPO; Java Flink; Kafka; Feast with
 
 The default simulator is a small custom fully observed 2D grid warehouse, not a physical dynamics simulator. MiniGrid is a reference/alternative requiring an explicit decision. Training and streaming are local and simulated. A free GitHub Pages frontend with browser SQLite mock data is in scope. Real robots, paid hosting, production HA, and sim-to-real claims are out of scope.
 
-The existing repository slug, realtime-recommendation-pipeline, is retained. The project has no license grant yet.
+The repository is named Reinforcement-Learning-Navigation-System. The project has no license grant yet.
 
 ## Run the implemented milestone
 
@@ -52,4 +52,4 @@ Use a new artifact directory for every run. The smoke task is intentionally fixe
 
 ## Dashboard
 
-The `web/` app provides browser SQLite with 18,000 labeled mock episodes, curriculum/scenario filters, episode details, CSV/SQLite export, research notes and the measured fixed-task PPO replay. Run `npm ci` then `npm test` in `web/`; see [deployment instructions](docs/DEPLOYMENT.md). [Open the live dashboard](https://jabrielabdillle.github.io/realtime-recommendation-pipeline/). Deployment and live filtering were verified on 2026-11-15.
+The `web/` app provides browser SQLite with 18,000 labeled mock episodes, curriculum/scenario filters, episode details, CSV/SQLite export, research notes and the measured fixed-task PPO replay. Run `npm ci` then `npm test` in `web/`; see [deployment instructions](docs/DEPLOYMENT.md). [Open the live dashboard](https://jabrielabdillle.github.io/Reinforcement-Learning-Navigation-System/). Deployment and live filtering were verified on 2026-11-15.
